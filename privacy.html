@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — ግዕዝ ሱዶኩ (Ge'ez Sudoku)</title>
+    <meta
+      name="description"
+      content="Official Privacy Policy for ግዕዝ ሱዶኩ — Ge'ez Sudoku v1.0.0 by Frezer Asfaw (English & Amharic)."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Noto+Serif+Ethiopic:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f6f4ee;
+        --card: #ffffff;
+        --text: #1c1917;
+        --muted: #57534e;
+        --border: #d6d3d1;
+        --accent: #b45309;
+        --accent-soft: #fef3c7;
+        --emerald: #047857;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0c0a09;
+          --card: #1c1917;
+          --text: #f5f5f4;
+          --muted: #a8a29e;
+          --border: #44403c;
+          --accent: #fbbf24;
+          --accent-soft: rgba(245, 158, 11, 0.14);
+          --emerald: #34d399;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont,
+          'Segoe UI', Roboto, sans-serif;
+        line-height: 1.68;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 28px 18px 56px;
+      }
+
+      .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 20px;
+      }
+
+      .back-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--card);
+        color: var(--text);
+        text-decoration: none;
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+
+      .back-link:hover {
+        border-color: var(--emerald);
+      }
+
+      .lang-nav {
+        display: inline-flex;
+        gap: 8px;
+      }
+
+      .lang-nav a {
+        padding: 8px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--card);
+        color: var(--text);
+        text-decoration: none;
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+
+      .lang-nav a.primary {
+        border-color: var(--accent);
+        background: var(--accent-soft);
+        color: var(--accent);
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 28px 24px;
+        margin-bottom: 24px;
+        box-shadow: 0 6px 24px -10px rgba(28, 25, 23, 0.12);
+      }
+
+      @media (min-width: 640px) {
+        .card {
+          padding: 36px 38px;
+        }
+      }
+
+      .brand {
+        font-family: 'Noto Serif Ethiopic', 'Plus Jakarta Sans', serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 0 4px;
+        color: var(--text);
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .meta-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+        margin-top: 20px;
+        padding: 14px 16px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        font-size: 0.875rem;
+      }
+
+      .meta-label {
+        display: block;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+        margin-bottom: 2px;
+      }
+
+      h2 {
+        font-size: 1.35rem;
+        margin: 0 0 12px;
+        color: var(--text);
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 10px;
+      }
+
+      h3 {
+        font-size: 1.05rem;
+        margin: 22px 0 8px;
+        color: var(--text);
+      }
+
+      h4 {
+        font-size: 0.96rem;
+        margin: 14px 0 6px;
+        color: var(--accent);
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--text);
+      }
+
+      ul {
+        margin: 0 0 14px;
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      a {
+        color: var(--emerald);
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.88em;
+        padding: 1px 5px;
+        border-radius: 5px;
+        background: var(--bg);
+        border: 1px solid var(--border);
+      }
+
+      .footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="topbar" aria-label="Page navigation">
+        <a class="back-link" href="/">← Ge'ez Sudoku / ወደ ጨዋታው</a>
+        <div class="lang-nav">
+          <a class="primary" href="#english">EN · English</a>
+          <a href="#amharic">አማ · አማርኛ</a>
+        </div>
+      </nav>
+
+      <header class="card">
+        <h1 class="brand">ግዕዝ ሱዶኩ — Ge'ez Sudoku · Privacy Policy</h1>
+        <p class="subtitle">Official Privacy Policy (English &amp; አማርኛ) — Google Play Store &amp; Web</p>
+        <div class="meta-grid">
+          <div>
+            <span class="meta-label">App / መተግበሪያ</span>
+            <strong>ግዕዝ ሱዶኩ — Ge'ez Sudoku v1.0.0</strong>
+          </div>
+          <div>
+            <span class="meta-label">Developer / አዘጋጅ</span>
+            <strong>Frezer Asfaw</strong>
+          </div>
+          <div>
+            <span class="meta-label">Contact / ኢሜይል</span>
+            <a href="mailto:ethioatashe@gmail.com">ethioatashe@gmail.com</a>
+          </div>
+          <div>
+            <span class="meta-label">Effective Date / ቀን</span>
+            <strong>December 4, 2026</strong>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- ENGLISH SECTION -->
+        <section id="english" lang="en" class="card">
+          <h2>Privacy Policy (English)</h2>
+
+          <h3>1. Overview</h3>
+          <p>
+            This Privacy Policy explains how <strong>ግዕዝ ሱዶኩ — Ge'ez Sudoku</strong> ("the App"),
+            developed by <strong>Frezer Asfaw</strong>, collects, uses, stores, and shares
+            information when you use the App. We are committed to protecting your privacy and
+            minimizing data collection.
+          </p>
+
+          <h3>2. Information We Collect and How It Is Stored</h3>
+
+          <h4>A. Data Stored Locally on Your Device</h4>
+          <p>
+            To provide core gameplay functionality, the App stores the following non-sensitive data
+            locally on your device (using browser/app local storage):
+          </p>
+          <ul>
+            <li>
+              <strong>Game Progress &amp; Statistics:</strong> Active classic and daily puzzle
+              boards, pencil notes, elapsed times, mistake counts, win streaks, top solve times, and
+              player rank progress.
+            </li>
+            <li>
+              <strong>Preferences &amp; Settings:</strong> Language selection (<code>EN</code> /
+              <code>አማ</code>), Light/Dark theme, board background pattern, Zen Mode, Digit Guide,
+              difficulty filters, and audio/music settings.
+            </li>
+            <li>
+              <strong>Profile Display &amp; Virtual Economy:</strong> Your chosen display username
+              (or auto-generated handle such as <code>Geez00001</code>), avatar selection, local
+              virtual coin balance, and virtual coin activity log.
+            </li>
+            <li>
+              <strong>Optional Local Avatar Photo:</strong> If you choose to upload a photo from
+              your device as your profile avatar, the image is resized and stored
+              <strong>only locally on your device</strong>. It is <strong>not</strong> uploaded to
+              our servers or shared with anyone.
+            </li>
+          </ul>
+
+          <h4>B. Data Processed Over the Network (Online Features)</h4>
+          <ul>
+            <li>
+              <strong>Public Weekly Leaderboard (Google Firebase / Cloud Firestore):</strong> The
+              App connects to Google Cloud Firestore to display public Weekly Leaderboard standings
+              (containing only non-personal data: display username, difficulty level, solve time,
+              mistake count, and week identifier).
+            </li>
+            <li>
+              <strong>Optional Account &amp; Cloud Sync (Disabled in v1.0.0):</strong> In version
+              1.0.0, user sign-in, in-app purchases, and advertisements are disabled. The App does
+              not require registration or collect your email address, phone number, real name, or
+              payment details. If optional Google Sign-In is enabled in a future update,
+              authentication is handled securely by Google Firebase Authentication, and only
+              non-personal gameplay data (display username, leaderboard scores, and virtual coin
+              wallet state) is stored in Cloud Firestore.
+            </li>
+            <li>
+              <strong>Daily Inspirational Quote Lookup:</strong> Once per calendar day, the App may
+              send a standard read-only HTTPS request to public quote services (<strong
+                >Wikiquote</strong
+              >
+              at <code>en.wikiquote.org</code> and <strong>Advice Slip</strong> at
+              <code>api.adviceslip.com</code>) to display a daily quote. No personal data or account
+              identifiers are included in these requests.
+            </li>
+          </ul>
+
+          <h3>3. How We Use Information</h3>
+          <p>We use the information described above strictly to:</p>
+          <ul>
+            <li>Save and restore your puzzles, statistics, ranks, and customization settings;</li>
+            <li>Display the Weekly Leaderboard and daily inspirational quote;</li>
+            <li>
+              Maintain virtual coin balances and protect the integrity of leaderboards and rewards;
+            </li>
+            <li>Respond to user support or data deletion inquiries sent to our contact email.</li>
+          </ul>
+
+          <h3>4. Data Sharing and Third-Party Service Providers</h3>
+          <p><strong>We do not sell, rent, or trade your personal data.</strong></p>
+          <p>
+            We only share or transmit data with the following categories of third-party service
+            providers as needed to operate app features:
+          </p>
+          <ul>
+            <li>
+              <strong>Cloud Database &amp; Infrastructure Provider (Google Firebase / Google Cloud):</strong>
+              Used to host and serve the Weekly Leaderboard (and, if account sign-in is enabled in a
+              future version, authentication and cloud wallet/profile sync). Google processes
+              network requests in accordance with Google's Privacy Policy.
+            </li>
+            <li>
+              <strong>Public Content APIs (Wikimedia / Wikiquote and Advice Slip):</strong> Receive
+              standard web request metadata (such as IP address and device user agent) solely when
+              fetching the daily quote.
+            </li>
+            <li>
+              <strong>Advertising &amp; Payment Providers:</strong> <strong>None in v1.0.0.</strong>
+              Version 1.0.0 contains no active third-party ad networks, behavioral trackers, or
+              payment SDKs. If ads or in-app purchases are added in a future release, this Privacy
+              Policy will be updated before those features go live.
+            </li>
+          </ul>
+
+          <h3>5. Data Retention and Deletion</h3>
+          <ul>
+            <li>
+              <strong>Local Data:</strong> Remains on your device only until you reset or clear app
+              storage or uninstall the App.
+            </li>
+            <li>
+              <strong>Cloud Data:</strong> Public leaderboard entries and any future cloud-synced
+              records are retained while active. You may request deletion of any cloud records
+              associated with your account or username at any time by emailing
+              <a href="mailto:ethioatashe@gmail.com">ethioatashe@gmail.com</a>.
+            </li>
+          </ul>
+
+          <h3>6. Children's Privacy</h3>
+          <p>
+            Ge'ez Sudoku is a general-audience puzzle game and does not knowingly collect personal
+            information from children under the age of 13 (or the minimum age required in your
+            jurisdiction). If you believe a child has provided personal information through support
+            or future online features, please contact us at
+            <a href="mailto:ethioatashe@gmail.com">ethioatashe@gmail.com</a> so we can delete it
+            promptly.
+          </p>
+
+          <h3>7. Security</h3>
+          <p>
+            All network communications with Firebase and quote services use HTTPS encryption in
+            transit, and database access is protected by strict server-side Firebase Security Rules.
+          </p>
+
+          <h3>8. Changes to This Privacy Policy</h3>
+          <p>
+            We may update this Privacy Policy as new features are introduced. Any updates will be
+            published on this webpage with a revised Effective Date.
+          </p>
+
+          <h3>9. Contact Us</h3>
+          <p>
+            If you have questions about this Privacy Policy or wish to request data access or
+            deletion, please contact:<br />
+            <strong>Frezer Asfaw</strong><br />
+            Email: <a href="mailto:ethioatashe@gmail.com">ethioatashe@gmail.com</a>
+          </p>
+        </section>
+
+        <!-- AMHARIC SECTION -->
+        <section id="amharic" lang="am" class="card">
+          <h2>የግላዊነት ፖሊሲ (አማርኛ)</h2>
+
+          <h3>1. አጠቃላይ መግቢያ</h3>
+          <p>
+            ይህ የግላዊነት ፖሊሲ <strong>ግዕዝ ሱዶኩ — Ge'ez Sudoku</strong> («መተግበሪያው») በ
+            <strong>Frezer Asfaw</strong> የተዘጋጀው ጨዋታ የተጠቃሚዎችን መረጃ እንዴት እንደሚሰበስብ፣
+            እንደሚጠቀም፣ እንደሚያስቀምጥ እና እንደሚያጋራ ያብራራል። የተጠቃሚዎችን ግላዊነት ለመጠበቅ እና
+            የመረጃ አሰባሰብን በተቻለ መጠን ለመቀነስ ቁርጠኞች ነን።
+          </p>
+
+          <h3>2. የሚሰበሰቡ መረጃዎች እና አቀማመጣቸው</h3>
+
+          <h4>ሀ. በእርስዎ መሳሪያ ላይ ብቻ የሚቀመጡ መረጃዎች (Local Storage)</h4>
+          <p>
+            መተግበሪያው ያለ መቆራረጥ እንዲሰራ የሚከተሉት መረጃዎች በእርስዎ ስልክ ወይም አሳሽ (መሳሪያ) ላይ ብቻ
+            ይቀመጣሉ፦
+          </p>
+          <ul>
+            <li>
+              <strong>የጨዋታ ሂደት እና ስታቲስቲክስ፦</strong> ያቋረጡት ክላሲክ እና የዕለቱ ጨዋታ ሰሌዳ፣ የእርሳስ
+              ማስታወሻዎች፣ ሰዓት፣ የስህተት ብዛት፣ ተከታታይ ድሎች፣ ፈጣን ጊዜዎች እና የደረጃ እድገት።
+            </li>
+            <li>
+              <strong>ምርጫዎች እና ቅንብሮች፦</strong> የቋንቋ ምርጫ (<code>አማ</code> /
+              <code>EN</code>)፣ የብርሃን/ጨለማ ገጽታ፣ የሰሌዳ ዳራ፣ ዜን ሞድ፣ የቁጥር እርዳታ እና
+              የድምፅ/ሙዚቃ ቅንብሮች።
+            </li>
+            <li>
+              <strong>የመገለጫ ስም እና ሳንቲሞች፦</strong> የመረጡት የተጫዋች ስም (ወይም እንደ
+              <code>Geez00001</code> ያለ አውቶማቲክ መለያ)፣ የአቫታር ምርጫ፣ የሳንቲም ቀሪ ሂሳብ እና የሳንቲም
+              እንቅስቃሴ ታሪክ።
+            </li>
+            <li>
+              <strong>በፍላጎት የሚመረጥ የመገለጫ ፎቶ፦</strong> ከመሳሪያዎ ላይ ፎቶ ቢጭኑ፣ ምስሉ መጠኑ
+              ተስተካክሎ <strong>በእርስዎ መሳሪያ ላይ ብቻ</strong> ይቀመጣል። ወደ ሰርቨር አይላክም፣ ለሌላ
+              አካልም አይጋራም።
+            </li>
+          </ul>
+
+          <h4>ለ. በኢንተርኔት የሚላኩ ወይም የሚነበቡ መረጃዎች</h4>
+          <ul>
+            <li>
+              <strong>ሳምንታዊ የደረጃ ሰንጠረዥ (Google Firebase / Cloud Firestore)፦</strong> መተግበሪያው
+              የጋራ ሳምንታዊ የደረጃ ሰንጠረዥን ለማሳየት ከ Google Cloud Firestore ጋር ይገናኛል (የሚታዩት
+              ግላዊ ያልሆኑ መረጃዎች ብቻ ናቸው፦ የተጫዋች መለያ ስም፣ የክብደት ደረጃ፣ የጨረሰበት ሰዓት፣ የስህተት ብዛት
+              እና ሳምንት)።
+            </li>
+            <li>
+              <strong>የመለያ መግቢያ እና ክፍያ/ማስታወቂያ (በv1.0.0 ውስጥ የታገዱ ናቸው)፦</strong> በዚህ
+              v1.0.0 እትም ውስጥ የ Google መለያ መግቢያ፣ የውስጠ-መተግበሪያ ግዢ እና ማስታወቂያዎች አይሰሩም
+              (ጠፍተዋል)። መተግበሪያው የኢሜይል አድራሻ፣ ስልክ ቁጥር፣ ትክክለኛ ስም ወይም የክፍያ መረጃ
+              አይጠይቅም፣ አይሰበስብም። ወደፊት በሚወጡ እትሞች የ Google መግቢያ ከተከፈተ፣ ማረጋገጫው በ Google
+              Firebase Authentication በኩል የሚፈጸም ሲሆን በ Cloud Firestore ውስጥ የሚቀመጠው የጨዋታ
+              ስም፣ ውጤት እና የሳንቲም ሂሳብ ብቻ ይሆናል።
+            </li>
+            <li>
+              <strong>የዕለቱ አነቃቂ ጥቅስ፦</strong> በቀን አንድ ጊዜ አነቃቂ ጥቅስ ለማሳየት መተግበሪያው ወደ
+              <strong>Wikiquote</strong> (<code>en.wikiquote.org</code>) እና
+              <strong>Advice Slip</strong> (<code>api.adviceslip.com</code>) መደበኛ የማንበብ ጥያቄ
+              (HTTPS) ሊልክ ይችላል። በእነዚህ ጥያቄዎች ውስጥ ምንም ዓይነት የግል መረጃ ወይም የተጠቃሚ መለያ
+              አይካተትም።
+            </li>
+          </ul>
+
+          <h3>3. መረጃን ለምን እንጠቀማለን?</h3>
+          <p>ከላይ የተጠቀሱትን መረጃዎች የምንጠቀመው ለሚከተሉት ዓላማዎች ብቻ ነው፦</p>
+          <ul>
+            <li>የጨዋታዎን ሂደት፣ ስታቲስቲክስ፣ ደረጃ እና ቅንብሮች ለማስቀመጥና መልሶ ለማቅረብ፤</li>
+            <li>ሳምንታዊ የደረጃ ሰንጠረዥን እና የዕለቱን አነቃቂ ጥቅስ ለማሳየት፤</li>
+            <li>የውስጠ-ጨዋታ ሳንቲሞችን እና የደረጃ ሰንጠረዡን ትክክለኛነት ለመጠበቅ፤</li>
+            <li>በኢሜይል ለሚላኩ የድጋፍ ወይም የመረጃ ስረዛ ጥያቄዎች ምላሽ ለመስጠት።</li>
+          </ul>
+
+          <h3>4. የመረጃ ማጋራት እና የሶስተኛ ወገን አገልግሎቶች</h3>
+          <p><strong>የተጠቃሚዎችን መረጃ ለማንም አንሸጥም፣ አናከራይም፣ አንለውጥም።</strong></p>
+          <p>
+            መረጃ የሚተላለፈው የመተግበሪያውን ተግባራት ለማስኬድ አስፈላጊ ከሆኑ የሶስተኛ ወገን አገልግሎት ሰጪዎች
+            ጋር ብቻ ነው፦
+          </p>
+          <ul>
+            <li>
+              <strong>የክላውድ ዳታቤዝ እና መሠረተ ልማት አቅራቢ (Google Firebase / Google Cloud)፦</strong>
+              ሳምንታዊ የደረጃ ሰንጠረዥን (እና ወደፊት የመለያ መግቢያ ሲከፈት መገለጫንና የሳንቲም ሂሳብን) ለማስተናገድ
+              ያገለግላል። Google መረጃዎችን በራሱ የግላዊነት ፖሊሲ መሠረት ያስተናግዳል።
+            </li>
+            <li>
+              <strong>የህዝብ ይዘት አገልግሎቶች (Wikimedia / Wikiquote እና Advice Slip)፦</strong>
+              የዕለቱን ጥቅስ ሲያቀርቡ እንደ መደበኛ የድር ጥያቄ (IP አድራሻ እና የመሳሪያ አሳሽ መረጃ) ያሉ
+              ቴክኒካዊ መረጃዎችን ሊቀበሉ ይችላሉ።
+            </li>
+            <li>
+              <strong>የማስታወቂያ እና የክፍያ አቅራቢዎች፦</strong>
+              <strong>በv1.0.0 ውስጥ የሉም።</strong> ይህ እትም ምንም ዓይነት የሶስተኛ ወገን ማስታወቂያ ወይም
+              የክፍያ መከታተያ የለውም። ወደፊት ማስታወቂያ ወይም ግዢ ሲጨመር ይህ ፖሊሲ አስቀድሞ ይሻሻላል።
+            </li>
+          </ul>
+
+          <h3>5. የመረጃ ማቆያ ጊዜ እና የመሰረዝ መብት</h3>
+          <ul>
+            <li>
+              <strong>በመሳሪያ ላይ ያለ መረጃ፦</strong> የመተግበሪያውን ውሂብ እስካላጸዱ ወይም መተግበሪያውን
+              እስካላጠፉ ድረስ በመሳሪያዎ ላይ ይቆያል።
+            </li>
+            <li>
+              <strong>በክላውድ ላይ ያለ መረጃ፦</strong> በደረጃ ሰንጠረዥ ወይም ወደፊት በመለያ የተመዘገበ
+              መረጃዎን እንድንሰርዝ ከፈለጉ በማንኛውም ጊዜ በ
+              <a href="mailto:ethioatashe@gmail.com">ethioatashe@gmail.com</a> በመጻፍ መጠየቅ
+              ይችላሉ።
+            </li>
+          </ul>
+
+          <h3>6. የሕፃናት ግላዊነት</h3>
+          <p>
+            ግዕዝ ሱዶኩ ለሁሉም ዕድሜ ክልል የተዘጋጀ የእንቆቅልሽ ጨዋታ ሲሆን ከ13 ዓመት በታች ከሆኑ ሕፃናት (ወይም
+            በአካባቢዎ ሕግ ከተወሰነው ዝቅተኛ ዕድሜ በታች) የግል መረጃን ሆን ብሎ አይሰበስብም። አንድ ሕፃን የግል
+            መረጃ እንደሰጠ ካመኑ ወዲያውኑ እንድናጠፋው በ
+            <a href="mailto:ethioatashe@gmail.com">ethioatashe@gmail.com</a> ያሳውቁን።
+          </p>
+
+          <h3>7. ደህንነት</h3>
+          <p>
+            ከ Firebase እና ከጥቅስ አገልግሎቶች ጋር የሚደረጉ የኔትወርክ ግንኙነቶች በሙሉ በ HTTPS የተመሰጠሩ
+            (encrypted) ሲሆኑ፣ የዳታቤዝ መዳረሻም በጥብቅ የ Firebase የደህንነት ሕጎች (Security Rules)
+            የተጠበቀ ነው።
+          </p>
+
+          <h3>8. የፖሊሲው ለውጦች</h3>
+          <p>
+            አዳዲስ ባህሪያት ሲጨመሩ ይህንን የግላዊነት ፖሊሲ ልናዘምነው እንችላለን። ማንኛውም ማሻሻያ በዚህ ድረ-ገጽ ላይ
+            ከተሻሻለበት ቀን ጋር ይለጠፋል።
+          </p>
+
+          <h3>9. ያግኙን</h3>
+          <p>
+            ስለዚህ የግላዊነት ፖሊሲ ጥያቄ ካለዎት ወይም የመረጃ ስረዛ ጥያቄ ለማቅረብ ከፈለጉ በሚከተለው አድራሻ
+            ያግኙን፦<br />
+            <strong>Frezer Asfaw</strong><br />
+            ኢሜይል፦ <a href="mailto:ethioatashe@gmail.com">ethioatashe@gmail.com</a>
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        ግዕዝ ሱዶኩ Ge'ez Sudoku v1.0.0 · By Frezer Asfaw
+      </footer>
+    </div>
+  </body>
+</html>
